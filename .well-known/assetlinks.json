@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mk.mealpy",
+      "sha256_cert_fingerprints": [
+        "54:49:9F:FB:9C:97:36:05:11:DE:DE:F7:98:C9:AB:1E:67:32:18:D0:07:74:FD:E6:8D:0D:58:09:41:9C:D0:88",
+        "37:A9:61:B5:5A:04:C2:D5:37:51:28:56:E6:55:C5:38:0C:FF:1D:F6:3A:82:B2:11:5C:B6:C6:A4:3C:10:71:DF",
+        "BE:48:FD:BE:32:50:E3:34:6B:3D:48:DE:EE:BA:90:E2:6D:0A:93:50:87:08:AA:85:DA:AC:A5:97:24:78:C0:86"
+      ]
+    }
+  }
+]
